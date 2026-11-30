@@ -4,79 +4,70 @@
 
 <html lang="es">
 <head>
-   <meta charset="UTF-8">
+  <meta charset="UTF-8">
   <meta name="description" content="Servicios de Maquillaje y Peinado profesionales en EDOMEX, CDMX y Eventos Destino">
   <meta name="keywords" content="Karen Avila Beauty, Maquillaje, Makeup, Peinado, Hair, Servicio de Maquillaje, Hair and makeup, Luxury makeup, curso de maquillaje, actualización de maquillaje, peinadora, hairstylist, maquilladora, mua,makeup artist">
   <meta name="author" content="Karen Ávila">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<head>
 
-<link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Agrave+Pro:wght@100..700&family=Fraunces:wght@400;700;800&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js"></script>
 
- <link rel="stylesheet" href="css/style.css">
-<title> Karen Ávila Beauty | Hair and Makeup </title>
-
+  <link rel="stylesheet" href="css/style.css">
+  <title>Karen Ávila Beauty | Hair and Makeup</title>
 </head>
- <!--AQUÍ INICIA EL CUIERPO DE MI PÁGINA-->
 
- <body>
+<!--AQUÍ INICIA EL CUERPO DE MI PÁGINA-->
+<body>
 
-    <!-- =======================Encabezado de la Página====================== -->
-    <header class= "header-Karen-Ávila-Beauty">
-     <div class="container header-Inicio">
-          <a href="#inicio" class="logo-Karen-Ávila-Beauty">
-                <img src="img/KABLOGO.png" alt="logo de Karen Ávila Beauty">
-            </a>
+  <!-- =======================Encabezado de la Página====================== -->
+  <header class="header-Karen-Ávila-Beauty">
+    <div class="container header-Inicio">
+      <a href="#inicio" class="logo-Karen-Ávila-Beauty">
+        <img src="img/KABLOGO.png" alt="logo de Karen Ávila Beauty">
+      </a>
 
-         <nav class="nav-Karen-Ávila-Beauty">
-            <ul> 
+      <nav class="nav-Karen-Ávila-Beauty">
+        <ul>
           <li><a href="#inicio">Inicio</a></li>
-          <li><a href="#Sobre nosotros">Sobre nosotros</a></li>
-          <li><a href="#Sociales">Sociales</a></li>
-          <li><a href="#Novias">Novias</a></li>
-          <li><a href="#XV">XV</a></li>
-          <li><a href="#Contacto">Contacto</a></li>
+          <li><a href="#servicios">Sobre nosotros</a></li>
+          <li><a href="#sociales">Sociales</a></li>
+          <li><a href="#novias">Novias</a></li>
+          <li><a href="#xv">XV</a></li>
+          <li><a href="#contacto">Contacto</a></li>
         </ul>
 
-            <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero un servicio de Maquillaje y Peinado.')">
-          <i data-lucide="message-circle"></i> Enviar mensaje 
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero un servicio de Maquillaje y Peinado.')">
+          <i data-lucide="message-circle"></i> Enviar mensaje
         </button>
-
-           </nav>   
-       </div>
-    </header>
-
-
-<!--Contenido principal-->
+      </nav>
+    </div>
+  </header>
 
 
-</main>
+  <!--Contenido principal-->
+  <main>
 
     <!--Seccion del Hero-->
- <section class="intro" aria-labelledby="intro-title">
-      <p class="intro-eyebrow">BIENVENIDO A  KAREN ÁVILA BEAUTY</p>
-      <h1 class="intro-title" id="intro-title">MAKEUP.<br><span>HAIR.</span></h1>
-      <span> Para cada evento especial
+    <section class="intro" id="inicio" aria-labelledby="intro-title">
+      <p class="intro-eyebrow">BIENVENIDO A KAREN ÁVILA BEAUTY</p>
+      <h1 class="intro-title" id="intro-title">TU MAQUILLAJE <span>Y PEINADO</span></h1>
+      <p class="intro-description">Beauty is our business. We create experiences that make you feel beautiful and confident.</p>
+    </section>
 
-        </span>
-      </h1>
-      <p class="intro-description"> BEAUTY IS OUT BUSSINESS 
-
- <!-- Galería principal: un video y dos imágenes -->
+    <!-- Galería principal: un video y dos imágenes -->
     <section class="gallery" id="galeria" aria-label="Galería principal">
 
-
       <!-- VIDEO -->
-      <article class="media-card media-cardvideo" data-video-card>
+      <article class="media-card media-card--video" data-video-card>
         <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
         <video
-          class="media-card media-card-video"
+          class="media-card__media media-card__video"
           data-hover-video
           muted
           loop
           playsinline
           preload="metadata"
-          poster="img/KABVIDEO.mp4"
           aria-label="Video de presentación">
           <source src="img/KABVIDEO.mp4" type="video/mp4">
           Tu navegador no puede reproducir este video.
@@ -85,14 +76,12 @@
         <!-- Capa oscura que permite leer el texto sobre el video -->
         <div class="media-card__shade" aria-hidden="true"></div>
 
-
-          <!-- Texto que aparece sobre el panel -->
+        <!-- Texto que aparece sobre el panel -->
         <div class="media-card__content">
-          <p class="media-card__number"> PRESENTACIÓN</p>
-          <h2 class="media-card__title">Experiencias únicas<br>Makeup</h2>
+          <p class="media-card__number">Servicios de Maquillaje y Peinado</p>
+          <h2 class="media-card__title">Experiencias únicas<br>Hair & Makeup</h2>
           <a class="media-card__link" href="#contacto">Descubrir <span aria-hidden="true">↗</span></a>
         </div>
-
 
         <!-- Control visible en pantallas táctiles y accesible con teclado -->
         <button class="video-toggle" type="button" data-video-toggle aria-label="Reproducir video" aria-pressed="false">
@@ -104,20 +93,18 @@
 
       <!--  IMAGEN 1-->
       <article class="media-card">
-        <!-- Reemplaza trayectoria.jpg por el nombre de tu fotografía. -->
+        <!-- OJO: .heic solo funciona en Safari. Convierte GLAM1.heic a GLAM1.jpg -->
         <img
           class="media-card__media media-card__image"
-          src="img/GRAD1.PNG"
-          alt="Fotografía que representa mi trayectoria"
+          src="img/GLAM1.jpg"
+          alt="Maquillaje social glam para eventos especiales"
           loading="lazy">
-
 
         <div class="media-card__shade" aria-hidden="true"></div>
 
-
         <div class="media-card__content">
-          <p class="media-card__number">02 / GRADUACIONES</p>
-          <h2 class="media-card__title">MAQUILLAJE<br>PEINADO</h2>
+          <p class="media-card__number">Eventos especiales</p>
+          <h2 class="media-card__title">Sociales<br>Graduaciones</h2>
           <a class="media-card__link" href="#contacto">Conocer más <span aria-hidden="true">↗</span></a>
         </div>
       </article>
@@ -125,80 +112,404 @@
 
       <!--  IMAGEN 2-->
       <article class="media-card">
-        <!-- Reemplaza proyectos.jpg por el nombre de tu fotografía. -->
         <img
           class="media-card__media media-card__image"
-          src="img/SOCIAL1.JPG"
-          alt="SOCIALES"
+          src="img/BRIDE1.jpg"
+          alt="Novia con maquillaje nupcial"
           loading="lazy">
-
 
         <div class="media-card__shade" aria-hidden="true"></div>
 
-
         <div class="media-card__content">
-          <p class="media-card__number">03 / PROYECTOS</p>
-          <h2 class="media-card__title">RESALTANDO TU <br>BELLEZA</h2>
-          <a class="media-card__link" href="#contacto">Ver galería <span aria-hidden="true">↗</span></a>
+          <p class="media-card__number">Bridal Experiences</p>
+          <h2 class="media-card__title">Maquillaje <br>Nupcial</h2>
+          <a class="media-card__link" href="#contacto">Ver más <span aria-hidden="true">↗</span></a>
         </div>
       </article>
-
 
     </section>
-<!--- FIN DE HERO -->
+    <!--- FIN DE HERO -->
+
 
     <!--- SECCIÓN PRODUCTOS, SERVICIOS -->
-
-    <section id="Servicios" class="Servicios">
+    <section id="servicios" class="Servicios">
       <div class="container">
         <div class="section-heading reveal">
-          <p class="eyebrow">Novias</p>
+          <p class="eyebrow">Sobre nosotros</p>
           <h2>Conoce nuestros servicios</h2>
           <p class="lead">
-                Descubre nuestros servicios y agenda 
-                tu cita con alguno de nuestros
-                 profesionales de la belleza 
-              </p>
+            Descubre nuestros servicios y agenda
+            tu cita con alguno de nuestros
+            profesionales de la belleza
+          </p>
         </div>
-      </article>
 
-        <!-- SERVICIO 1 - TARJETA -->
-      <div class="product-grid">
-          <article class="product-card reveal">
-            <img src="img/XV1.png" alt="Matcha de vainilla">
+        <!-- UN SOLO product-grid que contiene las 4 tarjetas -->
+        <div class="product-grid">
+
+          <!-- SERVICIO 1 - TARJETA -->
+          <article class="product-card reveal" id="xv">
+            <img src="img/XV1.png" alt="Quinceañera con maquillaje y corona">
             <div class="product-body">
               <span class="tag">XV</span>
               <h3>Maquillaje para XV</h3>
               <p class="price">Paquetes que incluyen prueba</p>
               <p class="description">Especial para la piel de las quinceañeras</p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">¡Pruébalo hoy!</button>
+              <button type="button" class="btn card" onclick="openModal('modal-Paquete')">¡Pruébalo hoy!</button>
             </div>
           </article>
 
-   <section id="servicios" class="servicios"> 
-      <div class="container">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Servicios de Maquillaje y Peinado</p>
-          <h2>Conoce nuestros servicios</h2>
-          <p class="lead">Especialistas en eventos especiales</p>
-        </div>
+          <!--SERVICIO 2 - TARJETA-->
+          <article class="product-card reveal" id="novias">
+            <img src="img/BRIDE1.jpg" alt="Novia con maquillaje nupcial">
+            <div class="product-body">
+              <span class="tag">Novias</span>
+              <h3>Novias</h3>
+              <p class="price">A partir de $5,000</p>
+              <p class="description">Bridal Experience</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Peinado')">Cotizar Servicio</button>
+            </div>
+          </article>
 
-<!--SERVICIO 1-TARJETA-->
-<div class="product-grid">
-          <article class="product-card reveal">
-            <img src="xxxx" alt="DESCRIPCIÓN">
+          <!--SERVICIO 3 - TARJETA-->
+          <article class="product-card reveal" id="sociales">
+            <img src="img/IMG_0021 2.PNG" alt="Maquillaje social aplicado con brocha">
             <div class="product-body">
               <span class="tag">Favorito</span>
-              <h3>NOVIAS</h3>
-              <p class="price">A partir de $5,0000</p>
-              <p class="description">Bridal Experience </p>
-              <button type="button" class="btn card" onclick="openModal('modal-caja')">Ver producto</button>
+              <h3>Sociales</h3>
+              <p class="price">Paquetes Premium y con aerógrafo</p>
+              <p class="description">Sociales, nuestro Bestseller</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Maquillaje')">Cotizar Servicio</button>
             </div>
-          </article
+          </article>
 
-    
+          <!--SERVICIO 4 - TARJETA-->
+          <!-- OJO: usa la misma foto que Sociales; cámbiala por una de graduación -->
+          <article class="product-card reveal" id="graduadas">
+            <img src="img/IMG_0021 2.PNG" alt="Maquillaje para graduación">
+            <div class="product-body">
+              <span class="tag">Graduadas</span>
+              <h3>Graduadas</h3>
+              <p class="price">Paquetes Premium y con aerógrafo</p>
+              <p class="description">Looks para graduaciones</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Aerografo')">Cotizar Servicio</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" id="graduadas">
+            <img src="img/IMG_0021 2.PNG" alt="Maquillaje para graduación">
+            <div class="product-body">
+              <span class="tag">Graduadas</span>
+              <h3>Graduadas</h3>
+              <p class="price">Paquetes Premium y con aerógrafo</p>
+              <p class="description">Looks para graduaciones</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Aerografo')">Cotizar Servicio</button>
+            </div>
+          </article>
+
+          <article class="product-card reveal" id="graduadas">
+            <img src="img/IMG_0021 2.PNG" alt="Maquillaje para graduación">
+            <div class="product-body">
+              <span class="tag">Graduadas</span>
+              <h3>Graduadas</h3>
+              <p class="price">Paquetes Premium y con aerógrafo</p>
+              <p class="description">Looks para graduaciones</p>
+              <button type="button" class="btn card" onclick="openModal('modal-Aerografo')">Cotizar Servicio</button>
+            </div>
+          </article>
+
+        </div> <!-- fin product-grid -->
+      </div> <!-- fin container -->
+    </section>
 
 
+    <!-- SECCION DE DIFERENCIADORES KAB -->
+    <section id="diferenciador" class="differentiators">
+      <div class="container">
+
+        <div class="section-heading reveal">
+          <h2 class="section-title">¿Por qué elegirnos?</h2>
+        </div>
+
+        <div class="differentiator-grid">
+
+          <article class="differentiator-card reveal">
+            <div class="benefit-icon">✦</div>
+            <h3>Experiencia Profesional</h3>
+            <p>Más de 5 años de experiencia en maquillaje para novias, XV años, producciones, pasarelas y campañas.</p>
+          </article>
+
+          <article class="differentiator-card reveal">
+            <div class="benefit-icon">✧</div>
+            <h3>Piel Impecable</h3>
+            <p>Maquillajes con acabados profesionales que resaltan tu belleza natural y permanecen impecables.</p>
+          </article>
+
+          <article class="differentiator-card reveal">
+            <div class="benefit-icon">♡</div>
+            <h3>Diseño Personalizado</h3>
+            <p>Cada look se adapta a tus facciones, personalidad, estilo y ocasión.</p>
+          </article>
+
+          <article class="differentiator-card reveal">
+            <div class="benefit-icon">♛</div>
+            <h3>Atención al Detalle</h3>
+            <p>Cuidamos cada detalle, desde la preparación de la piel hasta el acabado final de tu maquillaje.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECCIÓN BENEFICIOS -->
+    <section id="beneficios" class="benefits">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>¿Por qué confiar en nosotros?</h2>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card reveal">
+            <div class="benefit-icon"><i data-lucide="sparkles"></i></div>
+            <h3>Servicios personalizados</h3>
+            <p>Queremos conocerte y darte un resultado personalizado</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SECCIÓN TESTIMONIOS -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Reseñas</p>
+          <h2>Lo que dicen nuestras clientas</h2>
+        </div>
+
+        <div class="testimonial-viewport">
+          <div id="testimonial-track" class="testimonial-track">
+
+            <article class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-header">
+                  <img class="avatar" src="img/Avatar1.jpg.webp" alt="Retrato genérico de una mujer sonriente.">
+                  <div>
+                    <p class="name">Ana Luisa G.</p>
+                    <p class="occasion">Boda</p>
+                  </div>
+                </div>
+                <p class="quote">"Fue exactamente lo que imaginaba y mucho mejor. Mi maquillista me entendió perfecto"</p>
+                <div class="stars" aria-label="Cinco estrellas">★★★★★</div>
+              </div>
+            </article>
+
+            <article class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-header">
+                  <img class="avatar" src="img/Avatar2.jpg" alt="Retrato genérico de una mujer sonriente.">
+                  <div>
+                    <p class="name">Mariana R.</p>
+                    <p class="occasion">XV años</p>
+                  </div>
+                </div>
+                <p class="quote">"Mi hija se veía hermosa, todas sus fotos salieron geniales."</p>
+                <div class="stars" aria-label="Cinco estrellas">★★★★★</div>
+              </div>
+            </article>
+
+            <article class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-header">
+                  <img class="avatar" src="img/Avatar3.jpg.avif" alt="Retrato genérico de una mujer sonriente.">
+                  <div>
+                    <p class="name">Fernanda Ramirez J.</p>
+                    <p class="occasion">Graduación</p>
+                  </div>
+                </div>
+                <p class="quote">"Tenía miedo de contratar a alguien nuevo, pero el acompañamiento fue lindísimo, ya quiero reservar otra vez!"</p>
+                <div class="stars" aria-label="Cinco estrellas">★★★★★</div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!--NOS ENCONTRAMOS EN: DIRECCION-->
+    <section id="contacto" class="contact">
+      <div class="container contact-panel reveal">
+        <div class="contact-text">
+          <p class="eyebrow">Estamos cerca</p>
+          <h2>Hablemos de tu próximo evento</h2>
+          <p class="lead">Cuéntanos qué imaginas y lo convertimos en un detalle inolvidable.</p>
+          <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero platicar sobre un detalle personalizado.')">Escribir por WhatsApp</button>
+        </div>
+
+        <aside class="contact-info" aria-label="Datos de contacto">
+          <ul>
+            <li><i data-lucide="instagram"></i> <a href="https://www.instagram.com/karenavila_beauty/" target="_blank" rel="noopener noreferrer">@karenavila_beauty</a></li>
+            <li><i data-lucide="facebook"></i> <a href="https://www.facebook.com/p/Karen-Ávila-Beauty-100069939441672/" target="_blank" rel="noopener noreferrer">Karen Ávila Beauty</a></li>
+            <li><i data-lucide="mail"></i> <a href="mailto:k.castillo005@ebc.edu.mx">k.castillo005@ebc.edu.mx</a></li>
+            <li><i data-lucide="clock-3"></i> Lunes a domingo, citas de 5:00 am a 7:00 pm</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <p>© <span id="current-year"></span> Karen Ávila Beauty. Todos los derechos reservados.</p>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+
+
+  <!-- MODAL MAQUILLAJE SOCIAL -->
+  <div id="modal-Maquillaje" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Maquillaje-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/SOCIAL1.JPG" alt="Maquillaje social profesional KAB.">
+        <button type="button" class="modal-close" aria-label="Cerrar servicio" onclick="closeModal('modal-Maquillaje')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Maquillaje-title">Maquillaje Social</h2>
+        <p class="price">Agenda tu cita</p>
+        <p>Realzamos tu belleza con un maquillaje personalizado, diseñado para resaltar tus facciones y acompañarte en tus momentos especiales.</p>
+        <h3>Incluye:</h3>
+        <ul>
+          <li>Preparación de la piel</li>
+          <li>Maquillaje personalizado</li>
+          <li>Pestañas postizas</li>
+          <li>Sellado para mayor duración</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero información sobre el servicio de maquillaje social de KAB.')">Agendar por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- MODAL MAQUILLAJE CON AERÓGRAFO -->
+  <div id="modal-Aerografo" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Aerografo-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/AEROGRAFO.JPG" alt="Maquillaje profesional con aerógrafo.">
+        <button type="button" class="modal-close" aria-label="Cerrar servicio" onclick="closeModal('modal-Aerografo')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Aerografo-title">Maquillaje con Aerógrafo</h2>
+        <p class="price">Servicio especial</p>
+        <p>Una técnica que proporciona un acabado ligero, uniforme y de larga duración. Ideal para eventos especiales y ocasiones en las que buscas un resultado impecable.</p>
+        <h3>Beneficios:</h3>
+        <ul>
+          <li>Acabado uniforme y natural</li>
+          <li>Aplicación ligera</li>
+          <li>Mayor resistencia y duración</li>
+          <li>Ideal para fotografía y eventos</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero información y disponibilidad para maquillaje con aerógrafo en KAB.')">Agendar por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- MODAL PEINADO -->
+  <div id="modal-Peinado" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Peinado-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/PEINADO.JPG" alt="Peinado profesional para evento.">
+        <button type="button" class="modal-close" aria-label="Cerrar servicio" onclick="closeModal('modal-Peinado')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Peinado-title">Peinado Profesional</h2>
+        <p class="price">Agenda tu cita</p>
+        <p>Diseñamos el peinado ideal para complementar tu estilo, personalidad y tipo de evento, cuidando cada detalle para lograr un resultado especial.</p>
+        <h3>Opciones de peinado:</h3>
+        <ul>
+          <li>Ondas y cabello suelto</li>
+          <li>Recogidos y semirrecogidos</li>
+          <li>Coletas estilizadas</li>
+          <li>Peinados personalizados</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero información sobre los servicios de peinado de KAB.')">Agendar por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- MODAL PAQUETE -->
+  <div id="modal-Paquete" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Paquete-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/PAQUETE.JPG" alt="Servicio de maquillaje y peinado KAB.">
+        <button type="button" class="modal-close" aria-label="Cerrar servicio" onclick="closeModal('modal-Paquete')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Paquete-title">Makeup & Hair</h2>
+        <p class="price">Experiencia completa</p>
+        <p>Todo lo que necesitas para sentirte increíble en un solo servicio. Combinamos maquillaje y peinado para crear un look armonioso y personalizado.</p>
+        <h3>El servicio incluye:</h3>
+        <ul>
+          <li>Preparación de la piel</li>
+          <li>Maquillaje profesional</li>
+          <li>Pestañas postizas</li>
+          <li>Peinado personalizado</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero información sobre el paquete de maquillaje y peinado de KAB.')">Agendar por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+  
+
+  <div id="modal-Paquete" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Paquete-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/PAQUETE.JPG" alt="Servicio de maquillaje y peinado KAB.">
+        <button type="button" class="modal-close" aria-label="Cerrar servicio" onclick="closeModal('modal-Paquete')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Paquete-title">Makeup & Hair</h2>
+        <p class="price">Experiencia completa</p>
+        <p>Todo lo que necesitas para sentirte increíble en un solo servicio. Combinamos maquillaje y peinado para crear un look armonioso y personalizado.</p>
+        <h3>El servicio incluye:</h3>
+        <ul>
+          <li>Preparación de la piel</li>
+          <li>Maquillaje profesional</li>
+          <li>Pestañas postizas</li>
+          <li>Peinado personalizado</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero información sobre el paquete de maquillaje y peinado de KAB.')">Agendar por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+
+  <div id="modal-Paquete" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-Paquete-title">
+    <div class="modal-panel">
+      <div class="modal-image">
+        <img src="img/PAQUETE.JPG" alt="Servicio de maquillaje y peinado KAB.">
+        <button type="button" class="modal-close" aria-label="Cerrar servicio" onclick="closeModal('modal-Paquete')"><i data-lucide="x"></i></button>
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-Paquete-title">Makeup & Hair</h2>
+        <p class="price">Experiencia completa</p>
+        <p>Todo lo que necesitas para sentirte increíble en un solo servicio. Combinamos maquillaje y peinado para crear un look armonioso y personalizado.</p>
+        <h3>El servicio incluye:</h3>
+        <ul>
+          <li>Preparación de la piel</li>
+          <li>Maquillaje profesional</li>
+          <li>Pestañas postizas</li>
+          <li>Peinado personalizado</li>
+        </ul>
+        <button type="button" class="btn primary" onclick="openWhatsApp('Hola, quiero información sobre el paquete de maquillaje y peinado de KAB.')">Agendar por WhatsApp</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
 
 </body>
 </html>
